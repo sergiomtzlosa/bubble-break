@@ -1,0 +1,478 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1414A197EA13333B75ED84F8 /* LevelsManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 93C40C55DED59A48BCD5E368 /* LevelsManager.m */; };
+		1C4C78E34407BF55DB41B19A /* AudioEngine.m in Sources */ = {isa = PBXBuildFile; fileRef = 5C0694EBAA8A263A1CF50746 /* AudioEngine.m */; };
+		20ABFB5F5BE587BC0010526A /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D0212376BDF8D478DAA7A25 /* AVFoundation.framework */; };
+		2C74705453F2EAC45F87D30C /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = BFC19431CA29DE8B51F1FED3 /* AppDelegate.m */; };
+		2E92E4A546D8663BF74FFF3B /* ScoreStore.m in Sources */ = {isa = PBXBuildFile; fileRef = A248807A76719D2EEF9D2877 /* ScoreStore.m */; };
+		38046E4B4B52819E1220EEFF /* BBUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 90ABE9BFC81D7A30D9C48772 /* BBUITests.m */; };
+		3F6BDE700BB3EB7E4FDA41AE /* ShooterNode.m in Sources */ = {isa = PBXBuildFile; fileRef = 9FD8653531F5303C17B12957 /* ShooterNode.m */; };
+		3FFC5EBADAA71B63502759F7 /* LevelSelectScene.m in Sources */ = {isa = PBXBuildFile; fileRef = 9AC85517D430F2E79101CF40 /* LevelSelectScene.m */; };
+		47F2C92D95888161B11161A0 /* HelpScene.m in Sources */ = {isa = PBXBuildFile; fileRef = 5745C72C7DE23F8BB343347E /* HelpScene.m */; };
+		524A444CF56923A941B886D9 /* BBGameView.m in Sources */ = {isa = PBXBuildFile; fileRef = C4BDB3F90EBB9BA7250C8D06 /* BBGameView.m */; };
+		83580C827669D4E0C04CA57E /* BBShapes.m in Sources */ = {isa = PBXBuildFile; fileRef = EB379A9C3938773494C6D539 /* BBShapes.m */; };
+		91B86DDACF4DA903F8351F72 /* HighScoreScene.m in Sources */ = {isa = PBXBuildFile; fileRef = EE0E009C54055F3DB3AA6E87 /* HighScoreScene.m */; };
+		955935877C9D610EA4D3CF06 /* BBTheme.m in Sources */ = {isa = PBXBuildFile; fileRef = 486B9E6722C5188116EB826C /* BBTheme.m */; };
+		A2F7FFE021D76E9494810106 /* GameScene.m in Sources */ = {isa = PBXBuildFile; fileRef = C34B248A9B305699B0A6A840 /* GameScene.m */; };
+		A7AD0F4562064CBD11591B9B /* GameSettings.m in Sources */ = {isa = PBXBuildFile; fileRef = 57403CCCED58A2CF33CC5688 /* GameSettings.m */; };
+		ACC7325BA1A2995812A94309 /* BubbleNode.m in Sources */ = {isa = PBXBuildFile; fileRef = F915B39D2CB6C88CFC501150 /* BubbleNode.m */; };
+		BC98B95AEF7D099F43453015 /* LevelConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = 048ACB52BADD98F277DF1055 /* LevelConfig.m */; };
+		CE9BF90A95503A3700213E2E /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 0409F9988F0F0EF1BE13EB1A /* AppIcon.icns */; };
+		DBD3B894AD5E9417B4D3E7F6 /* MainMenuScene.m in Sources */ = {isa = PBXBuildFile; fileRef = DDEDF9A5ACE9C4658ECC1E02 /* MainMenuScene.m */; };
+		E3B15B533E94B11E045BFBCC /* SpriteKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BCA7804D51F03DACE94B1554 /* SpriteKit.framework */; };
+		E4540AE35C57B06CDC4D0B51 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 07025A1D50A5E876D712AAF1 /* Assets.xcassets */; };
+		F196D4F7D3AB51D2C9C0C75B /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 1C3BD9F7A66EA5264D55FFC4 /* main.m */; };
+		F90F6BB8D4F09A6486639E40 /* CharacterCatalog.m in Sources */ = {isa = PBXBuildFile; fileRef = 7D7E9B3255E2173595FD3229 /* CharacterCatalog.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03977189B4B46508935F4FF7 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		0409F9988F0F0EF1BE13EB1A /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		048ACB52BADD98F277DF1055 /* LevelConfig.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LevelConfig.m; sourceTree = "<group>"; };
+		07025A1D50A5E876D712AAF1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		118BF9AA609E41A06A6B4959 /* BBTheme.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BBTheme.h; sourceTree = "<group>"; };
+		1C3BD9F7A66EA5264D55FFC4 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		268488D9879B1E2AEF3E72FB /* HelpScene.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = HelpScene.h; sourceTree = "<group>"; };
+		27497117553AE86F649D1A93 /* BubbleBreak.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BubbleBreak.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		28E25C7436ADF062C22A0FC3 /* BBCommon.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BBCommon.h; sourceTree = "<group>"; };
+		310CE0D77296E7E65F95BC5F /* AudioEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AudioEngine.h; sourceTree = "<group>"; };
+		486B9E6722C5188116EB826C /* BBTheme.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BBTheme.m; sourceTree = "<group>"; };
+		530499D1BCB8E54CC5670650 /* BBGameView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BBGameView.h; sourceTree = "<group>"; };
+		53361AF46F3820BCAD90E635 /* ScoreStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ScoreStore.h; sourceTree = "<group>"; };
+		57403CCCED58A2CF33CC5688 /* GameSettings.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = GameSettings.m; sourceTree = "<group>"; };
+		5745C72C7DE23F8BB343347E /* HelpScene.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = HelpScene.m; sourceTree = "<group>"; };
+		5C0694EBAA8A263A1CF50746 /* AudioEngine.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AudioEngine.m; sourceTree = "<group>"; };
+		61115EFE992AF26A50C83E86 /* GameScene.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GameScene.h; sourceTree = "<group>"; };
+		710593110DA9979FBC46F9B5 /* ShooterNode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ShooterNode.h; sourceTree = "<group>"; };
+		7CDC331D202708349346BD7E /* BBUITests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BBUITests.h; sourceTree = "<group>"; };
+		7D0212376BDF8D478DAA7A25 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		7D7E9B3255E2173595FD3229 /* CharacterCatalog.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CharacterCatalog.m; sourceTree = "<group>"; };
+		8946DFA6B208D0E92F28EB35 /* LevelSelectScene.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LevelSelectScene.h; sourceTree = "<group>"; };
+		8B054E17A9FBAC52F1BB66F8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		90ABE9BFC81D7A30D9C48772 /* BBUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BBUITests.m; sourceTree = "<group>"; };
+		93C40C55DED59A48BCD5E368 /* LevelsManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LevelsManager.m; sourceTree = "<group>"; };
+		9AC85517D430F2E79101CF40 /* LevelSelectScene.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LevelSelectScene.m; sourceTree = "<group>"; };
+		9FD8653531F5303C17B12957 /* ShooterNode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ShooterNode.m; sourceTree = "<group>"; };
+		A0A07155FBEDAAA5AB6696C1 /* MainMenuScene.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MainMenuScene.h; sourceTree = "<group>"; };
+		A0D943AADA8AC28F5EF1193A /* BBShapes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BBShapes.h; sourceTree = "<group>"; };
+		A248807A76719D2EEF9D2877 /* ScoreStore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ScoreStore.m; sourceTree = "<group>"; };
+		A542057D76933ED2FD92F0FC /* LevelConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LevelConfig.h; sourceTree = "<group>"; };
+		A90DAD78C3CE89FE55D2122B /* CharacterCatalog.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CharacterCatalog.h; sourceTree = "<group>"; };
+		AE272758356C86BF58B87173 /* HighScoreScene.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = HighScoreScene.h; sourceTree = "<group>"; };
+		BCA7804D51F03DACE94B1554 /* SpriteKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SpriteKit.framework; path = System/Library/Frameworks/SpriteKit.framework; sourceTree = SDKROOT; };
+		BFC19431CA29DE8B51F1FED3 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		C34B248A9B305699B0A6A840 /* GameScene.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = GameScene.m; sourceTree = "<group>"; };
+		C4BDB3F90EBB9BA7250C8D06 /* BBGameView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BBGameView.m; sourceTree = "<group>"; };
+		D57A84E6B8773421CCDA9762 /* BubbleNode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BubbleNode.h; sourceTree = "<group>"; };
+		DDEDF9A5ACE9C4658ECC1E02 /* MainMenuScene.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MainMenuScene.m; sourceTree = "<group>"; };
+		EB379A9C3938773494C6D539 /* BBShapes.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BBShapes.m; sourceTree = "<group>"; };
+		EE0E009C54055F3DB3AA6E87 /* HighScoreScene.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = HighScoreScene.m; sourceTree = "<group>"; };
+		F0793D3E63B657E89045BF55 /* GameSettings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GameSettings.h; sourceTree = "<group>"; };
+		F915B39D2CB6C88CFC501150 /* BubbleNode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BubbleNode.m; sourceTree = "<group>"; };
+		FCD644C7A16A6462A8A689D6 /* LevelsManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LevelsManager.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		74E1B305B8A56BD139992B21 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E3B15B533E94B11E045BFBCC /* SpriteKit.framework in Frameworks */,
+				20ABFB5F5BE587BC0010526A /* AVFoundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		32837CC415F8A9158394BC81 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				27497117553AE86F649D1A93 /* BubbleBreak.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3DA434116CCDF742D8E9FBEA /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				310CE0D77296E7E65F95BC5F /* AudioEngine.h */,
+				5C0694EBAA8A263A1CF50746 /* AudioEngine.m */,
+				D57A84E6B8773421CCDA9762 /* BubbleNode.h */,
+				F915B39D2CB6C88CFC501150 /* BubbleNode.m */,
+				A90DAD78C3CE89FE55D2122B /* CharacterCatalog.h */,
+				7D7E9B3255E2173595FD3229 /* CharacterCatalog.m */,
+				F0793D3E63B657E89045BF55 /* GameSettings.h */,
+				57403CCCED58A2CF33CC5688 /* GameSettings.m */,
+				A542057D76933ED2FD92F0FC /* LevelConfig.h */,
+				048ACB52BADD98F277DF1055 /* LevelConfig.m */,
+				FCD644C7A16A6462A8A689D6 /* LevelsManager.h */,
+				93C40C55DED59A48BCD5E368 /* LevelsManager.m */,
+				53361AF46F3820BCAD90E635 /* ScoreStore.h */,
+				A248807A76719D2EEF9D2877 /* ScoreStore.m */,
+				710593110DA9979FBC46F9B5 /* ShooterNode.h */,
+				9FD8653531F5303C17B12957 /* ShooterNode.m */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		4311EB4DAA1F2238C472B830 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7D0212376BDF8D478DAA7A25 /* AVFoundation.framework */,
+				BCA7804D51F03DACE94B1554 /* SpriteKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A255C311AED4DC91C2A5B52C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0409F9988F0F0EF1BE13EB1A /* AppIcon.icns */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B9D3A69F888658BAA799DF1F = {
+			isa = PBXGroup;
+			children = (
+				DC46F776D3EA3C7B7BC75F5A /* BubbleBreak */,
+				4311EB4DAA1F2238C472B830 /* Frameworks */,
+				32837CC415F8A9158394BC81 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DC46F776D3EA3C7B7BC75F5A /* BubbleBreak */ = {
+			isa = PBXGroup;
+			children = (
+				03977189B4B46508935F4FF7 /* AppDelegate.h */,
+				BFC19431CA29DE8B51F1FED3 /* AppDelegate.m */,
+				07025A1D50A5E876D712AAF1 /* Assets.xcassets */,
+				28E25C7436ADF062C22A0FC3 /* BBCommon.h */,
+				530499D1BCB8E54CC5670650 /* BBGameView.h */,
+				C4BDB3F90EBB9BA7250C8D06 /* BBGameView.m */,
+				A0D943AADA8AC28F5EF1193A /* BBShapes.h */,
+				EB379A9C3938773494C6D539 /* BBShapes.m */,
+				118BF9AA609E41A06A6B4959 /* BBTheme.h */,
+				486B9E6722C5188116EB826C /* BBTheme.m */,
+				8B054E17A9FBAC52F1BB66F8 /* Info.plist */,
+				1C3BD9F7A66EA5264D55FFC4 /* main.m */,
+				3DA434116CCDF742D8E9FBEA /* Game */,
+				A255C311AED4DC91C2A5B52C /* Resources */,
+				F0C47FB965444075D669DB2F /* Scenes */,
+				FF9AE0F9F3929B1AB9FBC734 /* UITests */,
+			);
+			path = BubbleBreak;
+			sourceTree = "<group>";
+		};
+		F0C47FB965444075D669DB2F /* Scenes */ = {
+			isa = PBXGroup;
+			children = (
+				61115EFE992AF26A50C83E86 /* GameScene.h */,
+				C34B248A9B305699B0A6A840 /* GameScene.m */,
+				268488D9879B1E2AEF3E72FB /* HelpScene.h */,
+				5745C72C7DE23F8BB343347E /* HelpScene.m */,
+				AE272758356C86BF58B87173 /* HighScoreScene.h */,
+				EE0E009C54055F3DB3AA6E87 /* HighScoreScene.m */,
+				8946DFA6B208D0E92F28EB35 /* LevelSelectScene.h */,
+				9AC85517D430F2E79101CF40 /* LevelSelectScene.m */,
+				A0A07155FBEDAAA5AB6696C1 /* MainMenuScene.h */,
+				DDEDF9A5ACE9C4658ECC1E02 /* MainMenuScene.m */,
+			);
+			path = Scenes;
+			sourceTree = "<group>";
+		};
+		FF9AE0F9F3929B1AB9FBC734 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				7CDC331D202708349346BD7E /* BBUITests.h */,
+				90ABE9BFC81D7A30D9C48772 /* BBUITests.m */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DA93E9AB7585C786BE28A2A9 /* BubbleBreak */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0FAA19F23E7E4736DD634C10 /* Build configuration list for PBXNativeTarget "BubbleBreak" */;
+			buildPhases = (
+				F02CFD569CDB5B58C0D1F301 /* Sources */,
+				3237CD892C88183C30FC7883 /* Resources */,
+				74E1B305B8A56BD139992B21 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BubbleBreak;
+			packageProductDependencies = (
+			);
+			productName = BubbleBreak;
+			productReference = 27497117553AE86F649D1A93 /* BubbleBreak.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D7445CBA07BE6DA1E00CB0A9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 6CD1BB7347A848FB0F6A0531 /* Build configuration list for PBXProject "BubbleBreak" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B9D3A69F888658BAA799DF1F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 32837CC415F8A9158394BC81 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DA93E9AB7585C786BE28A2A9 /* BubbleBreak */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3237CD892C88183C30FC7883 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE9BF90A95503A3700213E2E /* AppIcon.icns in Resources */,
+				E4540AE35C57B06CDC4D0B51 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F02CFD569CDB5B58C0D1F301 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C74705453F2EAC45F87D30C /* AppDelegate.m in Sources */,
+				1C4C78E34407BF55DB41B19A /* AudioEngine.m in Sources */,
+				524A444CF56923A941B886D9 /* BBGameView.m in Sources */,
+				83580C827669D4E0C04CA57E /* BBShapes.m in Sources */,
+				955935877C9D610EA4D3CF06 /* BBTheme.m in Sources */,
+				38046E4B4B52819E1220EEFF /* BBUITests.m in Sources */,
+				ACC7325BA1A2995812A94309 /* BubbleNode.m in Sources */,
+				F90F6BB8D4F09A6486639E40 /* CharacterCatalog.m in Sources */,
+				A2F7FFE021D76E9494810106 /* GameScene.m in Sources */,
+				A7AD0F4562064CBD11591B9B /* GameSettings.m in Sources */,
+				47F2C92D95888161B11161A0 /* HelpScene.m in Sources */,
+				91B86DDACF4DA903F8351F72 /* HighScoreScene.m in Sources */,
+				BC98B95AEF7D099F43453015 /* LevelConfig.m in Sources */,
+				3FFC5EBADAA71B63502759F7 /* LevelSelectScene.m in Sources */,
+				1414A197EA13333B75ED84F8 /* LevelsManager.m in Sources */,
+				DBD3B894AD5E9417B4D3E7F6 /* MainMenuScene.m in Sources */,
+				2E92E4A546D8663BF74FFF3B /* ScoreStore.m in Sources */,
+				3F6BDE700BB3EB7E4FDA41AE /* ShooterNode.m in Sources */,
+				F196D4F7D3AB51D2C9C0C75B /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0A278E7AEB952140AB5D6DCA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = BubbleBreak/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bubblebreak.game;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		3070261C02FABBF16D93565A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = NO;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3558DC96CCEB4C3025A7291E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = BubbleBreak/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bubblebreak.game;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		83162A65500B503D22CD8031 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = NO;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0FAA19F23E7E4736DD634C10 /* Build configuration list for PBXNativeTarget "BubbleBreak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A278E7AEB952140AB5D6DCA /* Debug */,
+				3558DC96CCEB4C3025A7291E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6CD1BB7347A848FB0F6A0531 /* Build configuration list for PBXProject "BubbleBreak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3070261C02FABBF16D93565A /* Debug */,
+				83162A65500B503D22CD8031 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D7445CBA07BE6DA1E00CB0A9 /* Project object */;
+}
