@@ -2,6 +2,8 @@
 
 Bubble Break is a Pang-style 2D arcade game for macOS, written in Objective-C with SpriteKit. Fire a wire upward from your shooter at the bottom of the playfield and pop bouncing bubbles before they touch you. Hit a large bubble and it splits into two medium bubbles; hit a medium and it splits into two small bubbles; pop the small ones to clear the board.
 
+![BubbleBreak](preview.png)
+
 All art, music, sound effects, and the app icon are generated procedurally — there are no external image or audio assets.
 
 ## Features
